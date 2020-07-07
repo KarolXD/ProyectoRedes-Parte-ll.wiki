@@ -2,7 +2,7 @@
 
 > Parte servidor
 
-En ente apartado, es donde iniciaremos el servidor, dandole click sobre el botón 'Iniciar Servidor',
+En este apartado, es donde iniciaremos el servidor, dandole click sobre el botón 'Iniciar Servidor',
 también, si se presiona sobre el botón 'iniciar session', se le muestra la  Figura 1.2
   
 
