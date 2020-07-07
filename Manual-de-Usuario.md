@@ -21,13 +21,14 @@ Figura 1.2
 ![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Login.png)
 
 Directorio para guardar archivos.
+
 Cuando la persona haya colocado una contraseña y un usuario el programa automáticamente le creara una carpeta con el usuario del el para que la persona pueda ir a su respectiva carpeta a guardar sus archivos.
 
 La ruta del directorio estará en la carpeta donde este el proyecto en la carpeta llamada **directorios**.
-Si le damos doble click a la carpeta directores, podremos ver la figura 1.4
-
+Si le damos doble click a la carpeta directores, podremos ver la  figura (1.4)
 
 Figura 1.3
+
 ![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/direcctorio2.png)
 
 
