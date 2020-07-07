@@ -1,9 +1,10 @@
-Manual de Usuario.
+> Manual de Usuario.
 
-Parte servidor
-En ente apartado, es donde iniciaremos el servidor, dandole click sobre el botón 'Iniciar servidor',
- también, si se presiona sobre el botón 'iniciar session', se le muestra la  Figura 1.2
-  donde e inicia sesión la persona que desee crear su directorio para guardar sus documentos.
+> Parte servidor
+
+En ente apartado, es donde iniciaremos el servidor, dandole click sobre el botón 'Iniciar Servidor',
+también, si se presiona sobre el botón 'iniciar session', se le muestra la  Figura 1.2
+  
 
 
 Figura 1.1
