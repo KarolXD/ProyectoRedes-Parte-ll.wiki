@@ -9,7 +9,7 @@ también, si se presiona sobre el botón 'iniciar session', se le muestra la  Fi
 
 Figura 1.1
 
-![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/direcctorio2.png)
+![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Menu%20server.png)
 
 
 Inicio de sesión.
