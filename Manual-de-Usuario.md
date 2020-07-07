@@ -9,7 +9,7 @@ también, si se presiona sobre el botón 'iniciar session', se le muestra la  Fi
 
 Figura 1.1
 
-![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Menu%20server.png)
+![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/direcctorio2.png)
 
 
 Inicio de sesión.
@@ -24,6 +24,8 @@ Cuando la persona haya colocado una contraseña y un usuario el programa automá
 
 La ruta del directorio estará en la carpeta donde este el proyecto en la carpeta llamada directorios.
 
-![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/direcctorio.png)
+![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/direcctorio2.png)
 
 Entrando a esta carpeta el usuario podrá guardar todos los archivos que el quiera.
+
+![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/carpeta%20de%20usuario.png)
