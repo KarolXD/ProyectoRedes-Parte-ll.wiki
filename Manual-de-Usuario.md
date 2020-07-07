@@ -6,11 +6,12 @@ En ente apartado, es donde iniciaremos el servidor, dandole click sobre el botó
   donde e inicia sesión la persona que desee crear su directorio para guardar sus documentos.
 
 
+Figura 1.1
 ![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Menu%20server.png)
 
-Figura 1.1
+
 Inicio de sesión.
 En este apartado,  la persona solamente deberá escribir sus credenciales, en los campos correspondientes, una vez completados los datos, le da click sobre el botón.
 
-![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Login.png)
 Figura 1.2
+![](https://github.com/KarolXD/ProyectoRedes-Parte-ll/blob/master/imagenes/Login.png)
